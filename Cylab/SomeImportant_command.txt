@@ -1,0 +1,13 @@
+echo "the text" | tr 'A-Za-z' 'N-ZA-Mn-za-m' ---- ROT13 to normal text
+
+
+
+In AND operator of programming if the first condition is wrong then it will not go to the second one...it will run the code after the checking the first condition..Vice versa in OR operator
+
+In Break it stops when the condition is matched and exits from the loop...but in continue it only skips the value that matches the condition and then starts from the next value again and complete the loop fully.
+
+C program infinite loop : while(1) {}, for(;;) {} , do { }while(1)
+
+# you can use convert , stegsolve,zsteg,binwalk,stegseek,mmls,foremost,xxd,exiftool,strings -- for all finding meta data from any file.
+
+# You can use wireshart , tcpdump , netsniff-ng , nmap , scapy(python code library) ---- for extracting network packet.

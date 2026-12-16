@@ -1,6 +1,6 @@
 echo "the text" | tr 'A-Za-z' 'N-ZA-Mn-za-m' ---- ROT13 to normal text
 
-
+Cylab Vault Door Series -> Vault door 1 command: grep "[0-9]+|'.'" java_File.java | paste - - | sort -n | grep -oE "'.'" | tr -d "\n" ----- this command takes the character from the arrays and make a serial according the index number of array.
 
 In AND operator of programming if the first condition is wrong then it will not go to the second one...it will run the code after the checking the first condition..Vice versa in OR operator
 
@@ -11,3 +11,44 @@ C program infinite loop : while(1) {}, for(;;) {} , do { }while(1)
 # you can use convert , stegsolve,zsteg,binwalk,stegseek,mmls,foremost,xxd,exiftool,strings -- for all finding meta data from any file.
 
 # You can use wireshart , tcpdump , netsniff-ng , nmap , scapy(python code library) ---- for extracting network packet.
+
+Array can be passed as a function parameter, but it should be not in fixed size. Array should be : arr[] ;
+Arrays can be passed as arguments to functions in C. When an array is passed to a function, what is actually passed is the memory address of the first element.
+#include <stdio.h>
+
+// এখানে 'a' এবং 'b' হলো Parameter (প্যারামিটার)
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int x = 10, y = 20;
+
+    // এখানে 'x' এবং 'y' হলো Argument (আর্গুমেন্ট)
+    int sum = add(x, y); 
+
+    // সরাসরি মান পাঠালেও সেটি Argument (যেমন: 5 এবং 15)
+    int sum2 = add(5, 15); 
+
+    printf("Sum: %d\n", sum);
+    return 0;
+}
+
+Array algorithms are essential techniques for manipulating array data. Let's learn some common array operations.
+
+Finding the maximum value in an array:
+
+// Initialize an array
+int numbers[] = {4, 9, 2, 7, 5};
+
+// Set initial max to the first element
+
+int max = numbers[0];
+// Compare with other elements
+for (int i = 1; i < 5; i++) {
+    if (numbers[i] > max) {
+        max = numbers[i];
+    }
+}
+
+// Now max contains the largest value (9)

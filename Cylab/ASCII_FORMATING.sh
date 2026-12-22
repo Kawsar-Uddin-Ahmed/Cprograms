@@ -17,13 +17,13 @@ env printf '%02x' <hex_numbers> | xxd -r -p ; echo #env printf '%02x'  0x55 0x6e
 #Vice versa:
 
 
-#Decimal:
+#character to Decimal:
 #	env printf '%d\n' "'A" #' this one is used before "A" so that printf do not take it as number.
-#Hexadecimal:
+#character to Hexadecimal:
 #	env printf '0x%02x\n' "'A"	
-#Octal:
+#character to Octal:
 #	env printf '0%o\n' "'A"
-
+#Hexa to decimal : env printf '%d' <hexa_number>
 #N.B: '%x' only takes hex/octal/decimal number not string.
 
 #converting string (especially url decode string) to plain text:

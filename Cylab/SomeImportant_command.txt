@@ -52,3 +52,47 @@ for (int i = 1; i < 5; i++) {
 }
 
 // Now max contains the largest value (9)
+
+NULL Pointer in C : Initializing pointers to NULL is considered good programming practice because it prevents your pointer from containing random garbage values. An uninitialized pointer might contain any random memory address, which could lead to unpredictable behavior if you accidentally try to use it.You can check if a pointer is NULL before using it, which helps prevent crashes and makes your code more robust. This safety check becomes especially important as your programs grow more complex.
+
+#include<stdio.h>
+int main(){
+int *ptr ; 
+int a = 4 ; 
+ptr = &a;///this is the memory address 
+printf("%p",ptr);
+printf("%d",*ptr);// asterisk(*) means the value inside the memory; 
+*ptr = 60 ;//it will change the value of a. 
+printf("Changed value : %d",a); ///you can type this like this also : printf("Changed value : %d",*ptr); 
+return 0;
+}
+
+
+#include<stdio.h>
+
+int main()
+{
+int numbers[5] = {10, 20, 30, 40, 50};
+
+int *p = numbers;// It will print the first element only. p = &numbers[0] ; is same ase *p = numbers;
+
+printf("First element : %d\n", *p); 
+printf("Address of the memory : %p\n",p);
+printf("Address of the array : %p\n",&numbers);
+//to print all elements:
+printf("All elements of array : );
+for(int i = 0 ;i< 5 ;i++)
+{
+    printf("%d\n",*(p+i)); //When you write p + i, you're telling C to move i positions forward from the start of the p. The dereference operator * then gets the value at that location.
+}
+}
+
+When you increment a pointer with ++ or decrement it with --, the pointer doesn't just move by one byte. Instead, it moves by the size of the data type it points to. For an integer pointer, ptr++ moves forward by sizeof(int) bytes, landing exactly on the next integer in memory.
+
+int numbers[5] = {10, 20, 30, 40, 50};
+int *ptr = numbers;    // Points to first element (10)
+ptr++;                 // Now points to second element (20)
+ptr++;                 // Now points to third element (30)
+This automatic size calculation is what makes pointer arithmetic so powerful and convenient. You don't need to worry about byte calculations - C handles the memory addressing for you based on the pointer's data type.
+
+Pointer arithmetic is particularly useful for traversing arrays in loops. Instead of using array indices, you can increment a pointer to move through each element sequentially, which often results in more efficient code.

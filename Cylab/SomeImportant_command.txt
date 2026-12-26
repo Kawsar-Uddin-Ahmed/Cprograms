@@ -96,3 +96,5 @@ ptr++;                 // Now points to third element (30)
 This automatic size calculation is what makes pointer arithmetic so powerful and convenient. You don't need to worry about byte calculations - C handles the memory addressing for you based on the pointer's data type.
 
 Pointer arithmetic is particularly useful for traversing arrays in loops. Instead of using array indices, you can increment a pointer to move through each element sequentially, which often results in more efficient code.
+
+Pointer comparision means it's memory address comaprasion not value inside the address.

@@ -98,3 +98,14 @@ This automatic size calculation is what makes pointer arithmetic so powerful and
 Pointer arithmetic is particularly useful for traversing arrays in loops. Instead of using array indices, you can increment a pointer to move through each element sequentially, which often results in more efficient code.
 
 Pointer comparision means it's memory address comaprasion not value inside the address.
+
+In scanf() during array character input you cannot use & operator, because the name of an array is already an address. %s stops when it sees whitespace.
+scanf does not check whether the word fits in your array. A word that is too long is written past the end of the array. This is a buffer overflow: it can crash the program or be a security risk.
+
+char city[6];
+scanf("%s", city);  // "Paris" fits: 5 letters + '\0'
+                    // "London" does not: 6 + '\0'
+So make the array large enough for the input you expect. You can also put a limit before the s:
+
+scanf("%5s", city);  // stores at most 5 letters + '\0'
+
